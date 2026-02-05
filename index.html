@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO -->
+  <title>Vahob Sattarov — Frontend Developer (Junior → Middle)</title>
+  <meta name="description" content="Cinematic anime-inspired portfolio of Vahob Sattarov — Frontend Developer (Junior → Middle). Projects, skills, timeline, and contact." />
+  <meta name="theme-color" content="#0F172A" />
+  <link rel="canonical" href="./" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vahob Sattarov — Frontend Developer (Junior → Middle)" />
+  <meta property="og:description" content="Cinematic anime-inspired portfolio. Soft gradients, subtle motion, projects & skills." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="./" />
+  <meta property="og:image" content="assets/img/og-cover.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vahob Sattarov — Frontend Developer" />
+  <meta name="twitter:description" content="Cinematic anime-inspired portfolio. Projects, skills, timeline." />
+  <meta name="twitter:image" content="assets/img/og-cover.png" />
+
+  <!-- Favicons (optional placeholders) -->
+  <link rel="icon" href="assets/img/favicon.png" />
+
+  <!-- Google Font (optional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap (allowed) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="bg-deepnight text-surface">
+  <!-- Skip link (a11y) -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ambient background layers (CSS + canvas) -->
+  <div class="bg-wrap" aria-hidden="true">
+    <div class="bg-gradient"></div>
+    <div class="bg-grain"></div>
+    <canvas id="heroParticles" class="bg-canvas" aria-hidden="true"></canvas>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark glass-nav sticky-top" aria-label="Primary">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="Go to Home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">Vahob</span>
+          <span class="brand-sub text-muted ms-2 d-none d-sm-inline">Cinematic Portfolio</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav"
+                aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="siteNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2" id="navLinks">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home" data-nav="home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about" data-nav="about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills" data-nav="skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects" data-nav="projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact" data-nav="contact">Contact</a>
+            </li>
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-sm btn-primary-soft" href="#contact" aria-label="Jump to contact section">
+                Let’s build
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO (Opening Scene) -->
+    <section id="home" class="section hero-section" aria-label="Hero">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="hero-kicker reveal" data-reveal>
+              <span class="badge badge-soft" aria-label="Status">Available for collaboration</span>
+              <span class="dot-sep" aria-hidden="true"></span>
+              <span class="text-muted">Frontend Developer (Junior → Middle)</span>
+            </div>
+
+            <h1 class="hero-title mt-3 reveal" data-reveal>
+              Vahob Sattarov
+              <span class="hero-glow" aria-hidden="true"></span>
+            </h1>
+
+            <p class="hero-subtitle mt-3 reveal" data-reveal>
+              I craft <span class="text-accent">clean UI</span>, smooth interactions, and
+              <span class="text-primary">cinematic web experiences</span> — minimal, soft, and performance-first.
+            </p>
+
+            <div class="hero-cta mt-4 d-flex flex-wrap gap-2 reveal" data-reveal>
+              <a class="btn btn-primary btn-lg" href="#projects" aria-label="View projects section">
+                View Projects
+              </a>
+              <a class="btn btn-outline-soft btn-lg" href="#contact" aria-label="Go to contact section">
+                Contact
+              </a>
+              <a class="btn btn-ghost btn-lg" href="https://github.com/your-username" target="_blank" rel="noopener"
+                 aria-label="Open GitHub profile in a new tab">
+                GitHub
+                <span class="icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="hero-metrics mt-4 reveal" data-reveal>
+              <div class="metric-card">
+                <div class="metric-top">
+                  <span class="metric-label text-muted">Focus</span>
+                  <span class="metric-chip">UI/UX</span>
+                </div>
+                <div class="metric-value">Clean + Fast</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-top">
+                  <span class="metric-label text-muted">Vibe</span>
+                  <span class="metric-chip chip-accent">Cinematic</span>
+                </div>
+                <div class="metric-value">Soft Motion</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-top">
+                  <span class="metric-label text-muted">Stack</span>
+                  <span class="metric-chip chip-mint">Web</span>
+                </div>
+                <div class="metric-value">HTML · CSS · JS</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <!-- Right side "character card" -->
+            <div class="hero-card card-glass reveal" data-reveal aria-label="Profile card">
+              <div class="hero-card-top d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="avatar" aria-hidden="true">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-core"></div>
+                  </div>
+                  <div>
+                    <div class="h6 mb-1">Character Sheet</div>
+                    <div class="text-muted small">Frontend Developer</div>
+                  </div>
+                </div>
+                <span class="pill">Dark Mode Only</span>
+              </div>
+
+              <div class="hero-card-body mt-3">
+                <p class="mb-3 text-muted">
+                  Building polished interfaces with subtle motion and strong accessibility.
+                  Anime-opening mood, but professional execution.
+                </p>
+
+                <div class="hero-stats">
+                  <div class="stat">
+                    <div class="stat-label text-muted">UI Precision</div>
+                    <div class="stat-bar" role="progressbar" aria-label="UI Precision level" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                      <div class="stat-fill" style="width: 78%"></div>
+                    </div>
+                  </div>
+                  <div class="stat">
+                    <div class="stat-label text-muted">Motion Craft</div>
+                    <div class="stat-bar" role="progressbar" aria-label="Motion Craft level" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                      <div class="stat-fill accent" style="width: 65%"></div>
+                    </div>
+                  </div>
+                  <div class="stat">
+                    <div class="stat-label text-muted">Performance</div>
+                    <div class="stat-bar" role="progressbar" aria-label="Performance level" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                      <div class="stat-fill mint" style="width: 72%"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="hero-card-actions mt-4 d-flex gap-2">
+                  <a class="btn btn-sm btn-primary-soft w-100" href="#skills" aria-label="Go to skills section">
+                    Explore Skills
+                  </a>
+                  <a class="btn btn-sm btn-outline-soft w-100" href="#about" aria-label="Go to about section">
+                    Read Story
+                  </a>
+                </div>
+
+                <div class="tiny-note mt-3 text-muted">
+                  Tip: Use <kbd>Tab</kbd> to navigate — everything is keyboard friendly.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- subtle divider -->
+        <div class="section-divider mt-5" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT (Character arc) -->
+    <section id="about" class="section" aria-label="About">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow reveal" data-reveal>Character Arc</div>
+          <h2 class="section-title reveal" data-reveal>About</h2>
+          <p class="section-lead reveal" data-reveal>
+            Short, professional bio — focused on practical growth from Junior to Middle.
+          </p>
+        </div>
+
+        <div class="row g-4 g-lg-5 mt-1">
+          <div class="col-lg-6">
+            <div class="card-soft reveal" data-reveal>
+              <h3 class="h5 mb-3">Bio</h3>
+              <p class="text-muted mb-3">
+                I’m <strong>Vahob Sattarov</strong>, a Frontend Developer aiming to level up from
+                <strong>Junior → Middle</strong>. I build responsive, accessible interfaces with
+                soft motion and clean component structure. I enjoy turning complex UI into
+                simple, elegant experiences.
+              </p>
+
+              <ul class="about-bullets">
+                <li>Mobile-first UI with strong spacing, typography, and hierarchy</li>
+                <li>Vanilla JS interactions (scroll reveal, canvas particles, micro-UX)</li>
+                <li>Clean Git workflow & readable commits</li>
+                <li>REST-based integrations and pragmatic frontend architecture</li>
+                <li>Obsessed with “smooth, not loud” visuals</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card-soft reveal" data-reveal>
+              <h3 class="h5 mb-3">Timeline</h3>
+
+              <ol class="timeline" aria-label="Professional timeline">
+                <li class="timeline-item">
+                  <div class="timeline-dot" aria-hidden="true"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-top">
+                      <span class="timeline-title">Chapter 01 — Foundations</span>
+                      <span class="timeline-time text-muted">HTML · CSS · JS</span>
+                    </div>
+                    <p class="text-muted mb-0">
+                      Built core layout skills, responsive grids, accessibility, and UI structure.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="timeline-dot" aria-hidden="true"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-top">
+                      <span class="timeline-title">Chapter 02 — UI Systems</span>
+                      <span class="timeline-time text-muted">Bootstrap · Tailwind</span>
+                    </div>
+                    <p class="text-muted mb-0">
+                      Learned design consistency: spacing scales, reusable components, and clean styles.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="timeline-dot" aria-hidden="true"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-top">
+                      <span class="timeline-title">Chapter 03 — Real Projects</span>
+                      <span class="timeline-time text-muted">REST · Git · Deploy</span>
+                    </div>
+                    <p class="text-muted mb-0">
+                      Shipped demo apps, improved performance, and learned to deploy on GitHub Pages.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="timeline-item">
+                  <div class="timeline-dot" aria-hidden="true"></div>
+                  <div class="timeline-content">
+                    <div class="timeline-top">
+                      <span class="timeline-title">Chapter 04 — Level Up</span>
+                      <span class="timeline-time text-muted">Junior → Middle</span>
+                    </div>
+                    <p class="text-muted mb-0">
+                      Now focusing on architecture, state patterns, and crafting delightful UX details.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-divider mt-5" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS (Power system) -->
+    <section id="skills" class="section" aria-label="Skills">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow reveal" data-reveal>Power System</div>
+          <h2 class="section-title reveal" data-reveal>Skills</h2>
+          <p class="section-lead reveal" data-reveal>
+            Visual “levels” that stay soft, readable, and accessible.
+          </p>
+        </div>
+
+        <div class="row g-4 mt-1">
+          <div class="col-lg-4">
+            <div class="card-soft reveal" data-reveal>
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h5 mb-0">Frontend</h3>
+                <span class="pill pill-primary">Main</span>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>HTML / Semantic</span>
+                  <span class="text-muted">80</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="HTML skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" style="width: 80%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>CSS / Layout</span>
+                  <span class="text-muted">78</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="CSS skill level" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" style="width: 78%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>JavaScript</span>
+                  <span class="text-muted">70</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="JavaScript skill level" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill accent" style="width: 70%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>React</span>
+                  <span class="text-muted">55</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="React skill level" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill mint" style="width: 55%"></div>
+                </div>
+              </div>
+
+              <div class="tags mt-4" aria-label="Frontend tags">
+                <span class="tag">Responsive</span>
+                <span class="tag">A11y</span>
+                <span class="tag">Animations</span>
+                <span class="tag">UI Systems</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="card-soft reveal" data-reveal>
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h5 mb-0">Backend</h3>
+                <span class="pill pill-accent">Support</span>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>REST APIs</span>
+                  <span class="text-muted">60</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="REST APIs skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" style="width: 60%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>Auth Basics</span>
+                  <span class="text-muted">45</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Auth basics skill level" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill accent" style="width: 45%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>Data / JSON</span>
+                  <span class="text-muted">55</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Data and JSON skill level" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill mint" style="width: 55%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>Testing Mindset</span>
+                  <span class="text-muted">40</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Testing mindset skill level" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" style="width: 40%"></div>
+                </div>
+              </div>
+
+              <div class="tags mt-4" aria-label="Backend tags">
+                <span class="tag">REST</span>
+                <span class="tag">Fetch</span>
+                <span class="tag">CRUD</span>
+                <span class="tag">Docs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="card-soft reveal" data-reveal>
+              <div class="d-flex align-items-center justify-content-between">
+                <h3 class="h5 mb-0">Tools</h3>
+                <span class="pill pill-mint">Workflow</span>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>Git / GitHub</span>
+                  <span class="text-muted">65</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Git skill level" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill mint" style="width: 65%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>Bootstrap</span>
+                  <span class="text-muted">70</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Bootstrap skill level" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" style="width: 70%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>Tailwind</span>
+                  <span class="text-muted">55</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Tailwind skill level" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill" style="width: 55%"></div>
+                </div>
+              </div>
+
+              <div class="skill mt-3">
+                <div class="skill-top">
+                  <span>DevTools</span>
+                  <span class="text-muted">62</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="DevTools skill level" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100">
+                  <div class="skill-fill accent" style="width: 62%"></div>
+                </div>
+              </div>
+
+              <div class="tags mt-4" aria-label="Tools tags">
+                <span class="tag">CLI</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Lighthouse</span>
+                <span class="tag">Pages</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-divider mt-5" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (Episodes) -->
+    <section id="projects" class="section" aria-label="Projects">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow reveal" data-reveal>Episodes</div>
+          <h2 class="section-title reveal" data-reveal>Projects</h2>
+          <p class="section-lead reveal" data-reveal>
+            5 demo projects — anime vibe names, professional purpose.
+          </p>
+        </div>
+
+        <!-- Projects grid (will also be fillable via JS later; static HTML included for no-JS fallback) -->
+        <div class="row g-4 mt-1" id="projectsGrid" aria-label="Project list">
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card reveal" data-reveal>
+              <div class="project-top">
+                <div class="project-badge">Episode 01</div>
+                <div class="project-title h5 mb-0">Sakura UI Kit</div>
+              </div>
+              <p class="text-muted mt-2 mb-3">
+                Soft, reusable UI components library (cards, buttons, forms) with accessibility and clean spacing.
+              </p>
+              <div class="project-tags" aria-label="Tech tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">A11y</span>
+              </div>
+              <div class="project-actions mt-3">
+                <a class="btn btn-sm btn-primary-soft" href="#" aria-label="Open Sakura UI Kit live demo">Live</a>
+                <a class="btn btn-sm btn-outline-soft" href="#" aria-label="Open Sakura UI Kit GitHub repository">GitHub</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card reveal" data-reveal>
+              <div class="project-top">
+                <div class="project-badge">Episode 02</div>
+                <div class="project-title h5 mb-0">Starlight Dashboard</div>
+              </div>
+              <p class="text-muted mt-2 mb-3">
+                Responsive admin dashboard layout with charts placeholders, filters, and keyboard-friendly navigation.
+              </p>
+              <div class="project-tags" aria-label="Tech tags">
+                <span class="tag">Bootstrap</span>
+                <span class="tag">JS</span>
+                <span class="tag">Responsive</span>
+              </div>
+              <div class="project-actions mt-3">
+                <a class="btn btn-sm btn-primary-soft" href="#" aria-label="Open Starlight Dashboard live demo">Live</a>
+                <a class="btn btn-sm btn-outline-soft" href="#" aria-label="Open Starlight Dashboard GitHub repository">GitHub</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card reveal" data-reveal>
+              <div class="project-top">
+                <div class="project-badge">Episode 03</div>
+                <div class="project-title h5 mb-0">Kitsune Shop</div>
+              </div>
+              <p class="text-muted mt-2 mb-3">
+                Minimal e-commerce UI (product list, cart interactions) built with vanilla JS and clean component patterns.
+              </p>
+              <div class="project-tags" aria-label="Tech tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Vanilla JS</span>
+              </div>
+              <div class="project-actions mt-3">
+                <a class="btn btn-sm btn-primary-soft" href="#" aria-label="Open Kitsune Shop live demo">Live</a>
+                <a class="btn btn-sm btn-outline-soft" href="#" aria-label="Open Kitsune Shop GitHub repository">GitHub</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card reveal" data-reveal>
+              <div class="project-top">
+                <div class="project-badge">Episode 04</div>
+                <div class="project-title h5 mb-0">Midnight Notes</div>
+              </div>
+              <p class="text-muted mt-2 mb-3">
+                Notes app UI with localStorage, search, and smooth micro-animations (no frameworks).
+              </p>
+              <div class="project-tags" aria-label="Tech tags">
+                <span class="tag">JS</span>
+                <span class="tag">localStorage</span>
+                <span class="tag">UX</span>
+              </div>
+              <div class="project-actions mt-3">
+                <a class="btn btn-sm btn-primary-soft" href="#" aria-label="Open Midnight Notes live demo">Live</a>
+                <a class="btn btn-sm btn-outline-soft" href="#" aria-label="Open Midnight Notes GitHub repository">GitHub</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card reveal" data-reveal>
+              <div class="project-top">
+                <div class="project-badge">Episode 05</div>
+                <div class="project-title h5 mb-0">Aurora API Explorer</div>
+              </div>
+              <p class="text-muted mt-2 mb-3">
+                REST API explorer UI: fetch data, show loading states, error handling, and pagination patterns.
+              </p>
+              <div class="project-tags" aria-label="Tech tags">
+                <span class="tag">REST</span>
+                <span class="tag">Fetch</span>
+                <span class="tag">Git</span>
+              </div>
+              <div class="project-actions mt-3">
+                <a class="btn btn-sm btn-primary-soft" href="#" aria-label="Open Aurora API Explorer live demo">Live</a>
+                <a class="btn btn-sm btn-outline-soft" href="#" aria-label="Open Aurora API Explorer GitHub repository">GitHub</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="section-divider mt-5" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT (Ending credits) -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow reveal" data-reveal>Ending Credits</div>
+          <h2 class="section-title reveal" data-reveal>Contact</h2>
+          <p class="section-lead reveal" data-reveal>
+            Let’s create something clean, calm, and unforgettable.
+          </p>
+        </div>
+
+        <div class="row g-4 g-lg-5 mt-1">
+          <div class="col-lg-5">
+            <div class="card-soft reveal" data-reveal>
+              <h3 class="h5 mb-3">Links</h3>
+
+              <ul class="contact-list" aria-label="Contact links">
+                <li>
+                  <span class="contact-icon" aria-hidden="true">✉</span>
+                  <a href="mailto:your.email@example.com" aria-label="Send email">your.email@example.com</a>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">✈</span>
+                  <a href="https://t.me/your_username" target="_blank" rel="noopener" aria-label="Open Telegram in a new tab">
+                    t.me/your_username
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">⌂</span>
+                  <a href="https://github.com/your-username" target="_blank" rel="noopener" aria-label="Open GitHub profile in a new tab">
+                    github.com/your-username
+                  </a>
+                </li>
+              </ul>
+
+              <div class="contact-note mt-4 text-muted">
+                This form is a frontend demo (safe/fake submit). You can also switch it to <code>mailto:</code>.
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="card-soft reveal" data-reveal>
+              <h3 class="h5 mb-3">Send a message</h3>
+
+              <form id="contactForm" class="needs-validation" novalidate aria-label="Contact form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="name">Name</label>
+                    <input class="form-control form-control-soft" id="name" name="name" type="text"
+                           placeholder="Your name" required aria-required="true" />
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="email">Email</label>
+                    <input class="form-control form-control-soft" id="email" name="email" type="email"
+                           placeholder="you@example.com" required aria-required="true" />
+                    <div class="invalid-feedback">Please enter a valid email.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="subject">Subject</label>
+                    <input class="form-control form-control-soft" id="subject" name="subject" type="text"
+                           placeholder="Project / Collaboration / Question" required aria-required="true" />
+                    <div class="invalid-feedback">Please add a subject.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="message">Message</label>
+                    <textarea class="form-control form-control-soft" id="message" name="message" rows="5"
+                              placeholder="Tell me what you're building..." required aria-required="true"></textarea>
+                    <div class="invalid-feedback">Please write a message.</div>
+                  </div>
+
+                  <div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+                    <button class="btn btn-primary btn-lg" type="submit" aria-label="Submit contact form">
+                      Send
+                    </button>
+                    <button class="btn btn-outline-soft btn-lg" type="reset" aria-label="Reset contact form">
+                      Reset
+                    </button>
+
+                    <span id="formStatus" class="ms-auto small text-muted" role="status" aria-live="polite"></span>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer mt-5">
+          <div class="footer-inner">
+            <div class="text-muted small">
+              © <span id="year">2026</span> Vahob Sattarov — Cinematic Anime Portfolio.
+            </div>
+            <a class="back-top" href="#home" aria-label="Back to top">
+              Back to top ↑
+            </a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- No-JS fallback note -->
+  <noscript>
+    <div class="noscript-warning" role="alert">
+      This site uses a little JavaScript for smooth scrolling, scroll reveals, and canvas particles.
+      Please enable JavaScript for the full experience.
+    </div>
+  </noscript>
+
+  <!-- Bootstrap JS (bundle includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+
+  <!-- Project data (later you asked: projects/project-data.js) -->
+  <script src="projects/project-data.js"></script>
+
+  <!-- Your JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
